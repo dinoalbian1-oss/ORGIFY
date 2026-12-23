@@ -1,0 +1,93 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F7FB"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KAS KELUAR"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="#243B80"
+        android:gravity="center"
+        android:padding="15dp"/>
+
+    <EditText
+        android:id="@+id/etTanggalKeluar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tanggal Pengeluaran"
+        android:inputType="text"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etNamaPengeluaran"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama Pengeluaran"
+        android:inputType="textCapSentences"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etNominalKeluar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nominal Pengeluaran"
+        android:inputType="number"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etKeteranganKeluar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Keterangan"
+        android:inputType="textCapSentences"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnSimpanKeluar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SIMPAN KAS KELUAR"
+        android:textStyle="bold"
+        android:backgroundTint="#243B80"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Riwayat Kas Keluar"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#243B80"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/containerKasKeluar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnKembaliKeluar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KEMBALI"
+        android:backgroundTint="#607D8B"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

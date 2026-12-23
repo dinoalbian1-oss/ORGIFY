@@ -1,0 +1,109 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ORGIFY"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#243B80"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Digitalisasi Manajemen Organisasi"
+            android:textSize="13sp"
+            android:textColor="#607D8B"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selamat Datang, Administrator!"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#243B80"
+            android:padding="10dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#243B80"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SALDO ORGANISASI"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"/>
+
+            <TextView
+                android:id="@+id/tvSaldoDashboard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rp 0"
+                android:textColor="#FFFFFF"
+                android:textSize="27sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAnggota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DATA ANGGOTA"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/btnKasMasuk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KAS MASUK"/>
+
+        <Button
+            android:id="@+id/btnKasKeluar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KAS KELUAR"/>
+
+        <Button
+            android:id="@+id/btnKegiatan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KEGIATAN ORGANISASI"/>
+
+        <Button
+            android:id="@+id/btnLaporan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LAPORAN KEUANGAN"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LOGOUT"
+            android:backgroundTint="#C62828"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,88 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F7FB"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KEGIATAN ORGANISASI"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#243B80"
+        android:gravity="center"
+        android:padding="15dp"/>
+
+    <EditText
+        android:id="@+id/etNamaKegiatan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama Kegiatan"/>
+
+    <EditText
+        android:id="@+id/etTanggalKegiatan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tanggal Kegiatan"/>
+
+    <EditText
+        android:id="@+id/etLokasiKegiatan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Lokasi Kegiatan"/>
+
+    <EditText
+        android:id="@+id/etPenanggungJawab"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Penanggung Jawab"/>
+
+    <EditText
+        android:id="@+id/etKeteranganKegiatan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Keterangan Kegiatan"/>
+
+    <Button
+        android:id="@+id/btnSimpanKegiatan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SIMPAN KEGIATAN"
+        android:backgroundTint="#243B80"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Riwayat Kegiatan"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#243B80"
+        android:layout_marginTop="15dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/containerKegiatan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnKembaliKegiatan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KEMBALI"
+        android:backgroundTint="#607D8B"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

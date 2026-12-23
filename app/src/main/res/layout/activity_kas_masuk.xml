@@ -1,0 +1,91 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F3F6FC">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KAS MASUK"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#243B80"
+        android:gravity="center"
+        android:padding="15dp"/>
+
+    <EditText
+        android:id="@+id/etTanggal"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Tanggal transaksi"
+        android:inputType="text"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etNamaPenyetor"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Nama penyetor"
+        android:inputType="textPersonName"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etNominal"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Nominal uang masuk"
+        android:inputType="number"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etKeterangan"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Keterangan"
+        android:inputType="text"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnSimpanKas"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="SIMPAN KAS MASUK"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#243B80"
+        android:layout_marginTop="15dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RIWAYAT KAS MASUK"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#243B80"
+        android:paddingTop="20dp"
+        android:paddingBottom="10dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/containerKasMasuk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnKembaliKas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KEMBALI"
+        android:backgroundTint="#777777"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

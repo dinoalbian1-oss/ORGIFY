@@ -1,0 +1,54 @@
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="Orgify"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <!-- LOGIN -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+
+        <!-- DASHBOARD -->
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false"/>
+
+        <!-- DATA ANGGOTA -->
+        <activity
+            android:name=".AnggotaActivity"
+            android:exported="false"/>
+
+        <!-- KAS MASUK -->
+        <activity
+            android:name=".KasMasukActivity"
+            android:exported="false"/>
+
+        <!-- KAS KELUAR -->
+        <activity
+            android:name=".KasKeluarActivity"
+            android:exported="false"/>
+
+        <!-- KEGIATAN -->
+        <activity
+            android:name=".KegiatanActivity"
+            android:exported="false"/>
+
+        <!-- LAPORAN -->
+        <activity
+            android:name=".LaporanActivity"
+            android:exported="false"/>
+
+    </application>
+
+</manifest>
